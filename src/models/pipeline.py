@@ -121,13 +121,18 @@ class AnomalyDetectionPipeline:
 
         X_scaled = self.scaler.transform(X)
 
+        votes_if = (self.isolation_forest.predict(X_scaled) == -1).astype(int)
+        votes_lof = (self.lof.predict(X_scaled) == -1).astype(int)
+        votes_svm = (self.ocsvm.predict(X_scaled) == -1).astype(int)
+        ensemble_label = ((votes_if + votes_lof + votes_svm) >= self.min_votes).astype(int)
+
         df_scores = pd.DataFrame(
             {
                 "if_score": self.isolation_forest.score_samples(X_scaled),
                 "lof_score": self.lof.score_samples(X_scaled),
                 "svm_score": self.ocsvm.score_samples(X_scaled),
+                "ensemble_label": ensemble_label,
             },
             index=X.index if isinstance(X, pd.DataFrame) else None,
         )
-        df_scores["ensemble_label"] = self.predict(X)
         return df_scores

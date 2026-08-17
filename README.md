@@ -42,7 +42,7 @@ Da unterschiedliche Störungen unterschiedliche Signaturen haben, wurde bewusst 
 Statistische Merkmale je Druckplateau nach Detrending (Median-Filter-Baseline):
 - **RMS** – Schwingungsenergie um die Baseline
 - **Peak-to-Peak** – maximale Spannweite/Ausreißer-Spitzen
-- Ergänzt um Stufenübergreifende Aggregate (Max/Mean) für eine ganzheitliche Bewertung der Senkphase
+- Ergänzt um stufenübergreifende Aggregate (Max/Mean) für eine ganzheitliche Bewertung der Senkphase
 
 ## 📊 Ergebnisse
 

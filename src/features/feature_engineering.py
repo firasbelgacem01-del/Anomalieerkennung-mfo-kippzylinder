@@ -14,7 +14,8 @@ from typing import List
 def _detrend(signal: np.ndarray, kernel_size: int = 11) -> np.ndarray:
     """Entfernt den langsamen Trend mittels Median-Filter-Baseline."""
     if len(signal) < kernel_size:
-        kernel_size = max(1, len(signal) | 1)  # ungerade Zahl
+        n = len(signal)
+        kernel_size = max(1, n if n % 2 == 1 else n - 1)
     baseline = median_filter(signal, size=kernel_size)
     return signal - baseline
 

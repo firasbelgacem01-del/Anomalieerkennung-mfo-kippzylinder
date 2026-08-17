@@ -55,6 +55,9 @@ def segment_cycles(
 
     cycles = []
     for start, end in zip(cycle_starts, cycle_ends):
+        # Clamp end to valid index range
+        end = min(int(end), len(times) - 1)
+        start = int(start)
         duration = (times.iloc[end] - times.iloc[start]).total_seconds()
         if duration < min_cycle_duration_s:
             continue
