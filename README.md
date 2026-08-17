@@ -1,5 +1,5 @@
 # Anomalieerkennung-mfo-kippzylinder
-Entwicklung eines datenbasierten Systems zur frühzeitigen Erkennung von Anomalien an den Kippzylindern, als Grundlage für eine präzisere, zustandsorientierte Instandhaltung (Condition-Based Maintenance) – als Ergänzung zur bisherigen reaktiven Wartung.
+Entwicklung eines KI-datenbasierten Systems zur frühzeitigen Erkennung von Anomalien an den Kippzylindern, als Grundlage für eine präzisere, zustandsorientierte Instandhaltung (Condition-Based Maintenance) – als Ergänzung zur bisherigen reaktiven Wartung.
 # Datenbasierte Anomalieerkennung an Hydraulikzylindern industrieller MFO-Anlagen
 
 **Bachelorarbeit in Kooperation mit der Daimler Truck AG (Gießerei, Werk Mannheim)**
